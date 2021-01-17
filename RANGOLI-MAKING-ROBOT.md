@@ -1,35 +1,106 @@
 # ENGINEERING EXPLORATION
 ## 15CRP101
 ## RANGOLI BOT
-### ABSTRACT
-
-
-As a rising art form of the twenty first century, traditional forms of painting has gained acceptance as a two-dimensional art form, in the world of art. In spite of the creation of realistic application software for digital painting, traditional forms of painting like Rangoli is yet to be explored as a visual art form. The pith of this paper is to present a design that can cultivate thought, development and improvement of techno-tasteful values to mimic the human way of perception from viewing and drawing based on human modeling of Rangoli. The methodological strategies as discussed in this paper comprise an optical feedback perception based on camera input and an open source software framework for agent processing. Movements of the agent can be dynamically defined trough an intelligent interface and are performed by the agent in a responsive manner. Controlling behavior of  intelligent  agent  keeps  the  dynamism  manifested  by  the  human  behavior,  granting  spontaneous  and  dynamic  perception  of  drawing  in synchronism to perception from viewing, without any previous knowledge of it. 
 
 ### INTRODUCTION
-Most human work on visual input and process data depending on the visual input of the surrounding, People are not equipped with large number of sensors rather the visual input are processed in a intelligent manner to get the most sophisticated application or uses of human ideas and thoughts. Visual representation is an age old process where it is used for learning, teaching and expressing once mind or thinking to another person. In this system we tried to extend a very specific form of art i.e. Rangoli [1] and scale it up to apply on any surface using machine particularly computer. Rangoli came into existence from two words Rang which means color and Holi which implies festival of colors. Rangoli is an articulation of the imaginative self, regularly saw as  a manifestation of representation  toward oneself. Rangoli  is the  root of most profound  sense of being  thru craftsmanship in India. Symmetry of the Rangoli brings unified consideration. In India especially in southern part Rangoli is a must seen art in front of every house. It is believed that the moment you pass through Rangoli you are separated from the past and future and are compelled to stay in present. You will have full focus in the event that you are going for into a house. Furthermore this is precisely what the rangoli does to one's brain i.e. It has a relieving impact. Rangoli is an art of vibration example which was found by Indians a large number of years prior and been made a piece of the way of life for otherworldly, tasteful & exploratory purposes. Rangoli is truly not a mechanical or fancy marvel. Technology is growing at a pace. We have witnessed the invention of robots, machines, electricity etc. Industrial Robots can be used for different applications which simply cut across industrial and personal purposes. They perform different tasks based on how they have been programmed or taught manually. More and more HCI researchers are trying to make a mechanical device to draw what they visualize of.  As the ideas and technologies develop, it’s clear that drawing robots can be serious indeed. The development of service robot became popular recently due to the fact that society needs robots to relax human from the tedious, exhaustive physical efforts and time consuming job. Recent generations of robots has even more resemble to humans like drawing and artistic capacities as a hand drawn painting does not have the required looks as desired. This motivated researchers to design interactive drawing robots that can mimic the complexity and style of human modeling of Rangoli by applying Computer Aided Rangoli mechanism. The project places emphasis on outdoor painting, a domestic application using small robots.  In order to design such type of devices we will need an intelligent system, which can think like humans & do the task in the same way a human do. This can be done using haptic devices with the interaction of computers. With the use of simple hardware components like Arduino board and a motor shield. Our work is focused on drawing Rangoli of the given design. For that we are using edge detection algorithm to find the edges. A multilayered concept is also introduced to check the correctness of the device based on which the system also gets a real-time optical feedback of the device. On the basis of these feedbacks the system updates itself to work with the agent accordingly.
+The development of the x-y plotter is to scheming two dimensional data on a rectangular coordinate system. XY plotter prints by moving a pen or other instrument across the surface of a piece of a piece of paper. This project is to operate drawing the figure or text by milling machine. By using this XY plotter we can draw the complex line art and including text. The result is very accurate. 
 
-### RELATED WORKS
- Similar idea identified with this thought has been used to build up a framework which is remotely controlled by means of an Android device [2] by a group of research individuals from New York Institute of Technology. The framework is implied for hunt mission under the rubbles in the event of common debacles. The gadget used by them is sufficiently little to move over and go through tight spaces. As because of the light weight of the gadget it can move over the rubbles without taking a chance with the lives of conceivable survivors. This framework uses sensors which devours a ton of vitality and in addition have higher expense. In an alternate work a Wall painting robot [3] is used for picture painting in the outer walls, cleaning, tile division senses and repair work without the inclusion of people to minimize the danger of life of individuals working in common structure development. However the fundamental bad mark of this framework is that it needs an immense set up for legitimate working.  In  another  work  a  robotic system  [4]  was  customized  to  paint  letter  sets  using  its  Flex  pendant.  The  Flex  Pendant was  utilized  to physically instruct the robot how to take after the ways for particular focuses of letters. The robot End Effecter was picked and mounted on the robot to perform a powerful painting assignment. It was modified in light of its usefulness.
-A smart device to design and fabricate graphics on uneven surface is described in [5]. Apart from painting graphics on uneven surface this system omits the drawbacks of previously developed system related to this concept and also overcome throughout involvement of humans in due course of painting.
+this project mainly uses three software:
+CorelDraw
+Lazy CAM and Mach 3 milling based on G-code command the desire outputs can be loaded rapidly.
 
- 3.PROPOSED WORK:  In handmade surface painting or big size surface painting it is difficult to maintain proper scaling and projection angle and it is always confined with expert painters. Hence in order to overcome the human effort and to make the work more efficient we have proposed this system where, we are using a multilayered approach to attain uneven surface painting using a physical moving agent, one optical feedback and an intermediate system guidelines/guide grid. Agent’s movement will be observed and guided by the camera placed at the top of the structure or support. The camera will observe agent’s movement and  its relevant actions  which will be  predetermined by edge detected image and the feedback of application will be compared with the predetermined layers for calibrating the movement and for attaining the actual planned figure on a surface using any particular color or granules.
-
- 3.1MULTILAYERED APPROACH:   In the field of automated painting it’s hard to detect the outcome of any technical error resulting in undesired painting. It can be overcome using an interactive system. For implementing such systems a new approach is being used which is multilayered approach. It comprises of four layers which is being depicted in figure 1. Each layer is having a resemblance with human nature while drawing. Here Layer 1 is the physical layer which is the actual outcome of the system recorded by the web cam similar as human looks in to an object while drawing. Layer 2 and layer 3 are assumed to be a virtual layer. Layer 2 is used for comparison between layer 3 and Layer 1 that is, where the moving agent has sprayed color. The compared value is being sent as feedback to the system same as human compares the drawn image with the actual one and performs further steps accordingly. Layer 3 is used for projecting edge detected image, it is the image perceived by the human. Layer 4 tracks the current position of the agent which is same as positioning our hand during drawing. As it keeps on comparing the drawn image with the actual image hence this approach is feasible in avoiding any discrepancy occurred during drawing.
+the main components are:
+stepper motor
+TB660 driver
+parallel port
+Mach3 interface card and other mechanisms.
+  
+ COMPONENTS OF THE PROJECT
+There are three major subsystem of this project
+description. They are
+1. Mechanical
+2. Electrical
+3. Software
  
-![image 1](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig1/AS:391394230325248@1470327064054/Multilayered-approach.png)
+Table .1 Single axis TB6600 Stepper Motor pins
+description[6]
+Connecting
+ Terminal
+Meaning
++32V,GN
+D
+Positive and negative power supply
+terminal
+A+, A- Motor A
+B+,B- Motor B
+CLK- Pulse input
+CW- Direction input
+EN- Enable input
++5V input terminal of common end
 
-     Fig. 1 Multilayered approach
+![image 2](https://www.vitalsystem.com/portal/motion/hicon/hicon_integra/integra_sm-595.jpg)
+Mach3 I/O Interface card
 
-  3.2 SETUP EXPLANATION:   The best part of this system is its interactive behavior with the haptic device shown in figure 2 which is carried out using optical sensor for feedback. This feedback is processed and passed to Arduino [6] placed on the agent through wireless medium for controlling the movement of the agent. Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing software for the board. It is easy to implement, has a simple structure with huge functionality. In this system Arduino UNO board is used. Arduino is connected to a wireless device ZigBee [7] for receiving signal from the system through ZigBee shield. For the movement of agent Johnson geared wheels having 7inches by 6inches dimension is used, the agent is significantly denoted by a glowing LED on center of the sprinkler in order to distinguish it from any other object in the vicinity of the camera. Johnson geared wheels are controlled by Arduino through Dual H-Bridge [8] which accepts standard TTL logic levels and drive inductive loads such as motors. The Arduino is programmed to control the movement of the agent and for spraying color shown in figure.5 Rangoli to be drawn is first browsed and then it is passed through an edge detection filter for extracting the edges of desired Rangoli. Layer 3 virtually project this edge detected image. The system begins examining starting with one corner then onto the next in a straight manner as it may be. Here supposition is that the canvas will be of square or rectangular shape henceforth examining for the focuses is raster scanning method. All the While it likewise locates agent’s position at first glance which is projected in layer 4. While scanning, system compares layer1 and Layer3 of the multilayered approach. In the wake of getting agent’s position system sends agent to first spot on Physical Layer or Layer 1. From there onwards the system will begin spraying the color. The sprayed position and sprayed shape is checked by the camera where it is always sending the live status of the depiction to the computer. Computer compares the sprayed image with the desired pattern which helps in keeping track of the working of the system. A flowchart is depicted below in figure 3 which explains the processing of this system.
+### Software Installation
 
-![image 2](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
+Mach3 is distributed by ArtSoft USA over the Internet.
+When run the downloaded file, will be guided through the
+usual installation steps for a Windows program such as
+accepting the license conditions and selecting the folder for
+Mach3.ArtSoft USA recommends that allow Mach3 to use its
+default installation folder C:\Mach3.[3]
 
-Fig. 2 Haptic device (agent)
 
- 4. SYSTEM DESIGN  4.1 FUNCTIONALITY:   The  system  is  designed  to  perform  traditional  painting  using  open  source  framework  with  contemporary  tools  to  create  human  drawing environment like situation. The flowchart for accomplishing such task is explained below
+Motor driver for XY plotter
+In this project, Single Axis TB6600 Stepper Motor Driver
+IC is used to control the stepper motors. The pin description
+of stepper motor driver.
 
-![image 3](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig3/AS:391394230325251@1470327064153/Flowchart-of-the-system.png)
+![image](https://images-na.ssl-images-amazon.com/images/I/41UYuUf%2BM2L._AC_SY355_.jpg)
+Single axis TB6600 stepper motor driver IC
 
-Fig.3 Flowchart of the system
+### HARDWARE IMPLEMENTATION OF XY PLOTTER
+
+XY-Plotter is a mini Computer Numerical Control
+(CNC) machine. XY-Plotter is a drawing robot based on
+make block platform, precision is 0.005mm, working area is
+310mm × 390mm.In this project, specifications of a simple
+prototype XY- Plotter is achieved by drawing the figure, by
+writing the desired text with a theoretical resolution 0.005mm
+and maximum feed rate 50mm/minutes. If we want to use the
+XY- Plotter, we first open the Croal Draw Software. Next, we
+write desired text or plot the figure which we want to design
+and then save as dxf.file. Second, we open the Lazy CAM
+Software and .dxf file from Coral Draw is inserted to Lazy
+CAM Software to produce G Code. XY- Plotter is actually
+run with Mach3 Software using the G Code. We already use
+the .dxf and .dwf file type that changing G Code. Finally, the
+desired output is achieved and we can see it on the drawing
+paper.
+
+![image 3](https://content.instructables.com/ORIG/FDE/RZIX/GNA2S3BF/FDERZIXGNA2S3BF.jpg?auto=webp)
+
+
+![](data:image/jpeg;base64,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)
+Result of XY plotter of desired text output
+
+### CONCLUSION
+
+This project is XY-Plotter that is portable mini CNC
+machine. An XY-Plotter that operates in two axes of motion
+(“X” and “Y”) in order to draw continuous vector graphics.
+XY-Plotter uses pencil to plot the paper that is lying on the
+flat surface area of the plotter. It is achieved because the
+XY-Plotter is connected to a computer, which is equipped
+with specialized plotting design or drawing computer
+software programs. Those computer software programs are
+responsible for sending the necessary plotting dimensions or
+designs in order to command the pencil to produce the correct
+project plotting needs.
+
+### REFERENCE:
+ Mach3 CNC Controller Software Installation and Configuration
+Version3
+ https://www.makerlab-electronics.com/product/tb6600-single-axisstepper-motor-driver/
+ www.ni.com
 
