@@ -23,5 +23,67 @@ In order to design such type of devices we will need an intelligent system, whic
 
 The L298 is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage, high current dual full-bridge driver de- signed to accept standard TTL logic levels and drive inductive loads such as relays, solenoids, DC and stepping motors.
 
+3. 220 mAh battery:
 
-  
+ ![image 4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTASIfTRtZWoAz_2vXOu6VPUp18fSlMOTB_9A&usqp=CAU)
+
+TRP TRADERS 18650 2200 mAh, 3.7 Volt Rechargeable Lithium Cell Li pac Micro Lithium Cell CR2032 Coin 3v Computer Motherboard CMOS C...
+
+Entrox 18650 Li-ion 2200mAh Battery.
+
+4. Caster wheel:
+
+![](https://i.pinimg.com/600x315/5c/eb/32/5ceb32103d9770870199ca511f8ff17f.jpg)
+
+A caster (or castor) is an undriven wheel that is designed to be attached to the bottom of a larger object (the "vehicle") to enable that object to be moved. Casters are used in numerous applications, including shopping carts, office chairs, hospital beds, and material handling equipment.
+
+5. Robot mount:
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCyZ5_J1Dp0aVxa3rj8WvVwh0EAciNTzrjmw&usqp=CAU)
+
+6. 2 DC motors:
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSPer9iOiQgnAaYjRUzxZIIdKZJ6QqtduLpQ&usqp=CAU)
+
+A DC motor is any of a class of rotary electrical motors that converts direct current electrical Workings of a brushed electric motor with a two-pole rotor (armature) and permanent magnet.
+
+7. I servo motor:
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7qJolV0Dl773MfAkGEIqbCw_pwbMJynO-0g&usqp=CAU)
+
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
+
+8. Wheels:
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSQsADBLexu9_mg-AYCGdOTSG7CYodFf9LMQ&usqp=CAU)
+
+The in-wheel motor is a type of EV (electric vehicle) drive system. Conventional EVs feature a design where the gasoline engine is substituted with an electric motor. The in-wheel motor EV, though, installs motors right around each of the driving wheels to directly power the wheels.
+
+### WORKING:
+
+We will be given a list of shapes and we will write the Arduino codes for the given shapes. Accordingly so that our robot is able to draw a Rangoli of that shape taking care of where to and where not to drop the Rangoli powder. Also we will ensure that the robot does not smudge the Rangoli when it is moving.
+
+### TOOLS AND SOFTWARES USED:
+
+1. Arduino IDE
+2. Soldering kit
+
+### PICTURES:
+
+![](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
+
+![](https://i.pinimg.com/600x315/ec/61/39/ec6139cf8276780a3b9755af7616a612.jpg)
+
+![](https://i.pinimg.com/originals/c2/b4/b3/c2b4b32508fe59236556dc0dca73811f.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
