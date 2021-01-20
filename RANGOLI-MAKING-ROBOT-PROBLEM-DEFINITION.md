@@ -62,7 +62,12 @@ Design a semi-automatic Rangoli bot machine, which is able to do accurate design
 
 ## Problem definition version 1.2:
 
+Design a semi-automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feets, should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously.
 
+## 1.5 Establish Functions
+
+1. design to perform traditional drawing
+2. it should 
 
 
 
