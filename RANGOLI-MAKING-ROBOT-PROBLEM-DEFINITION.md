@@ -54,9 +54,9 @@ Design a semi-automatic Rangoli bot machine, which is able to do accurate design
 
 ## 1.4 Identify constraints
 
-1.Machine should be less weighted.
-2.Cost of machine should be with in Rs 5000
-3.The machine should work for 3 HRS continuously.
+1. Machine should be less weighted.
+2. Cost of machine should be with in Rs 5000.
+3. The machine should work for 3 HRS continuously.
 4. Maximum weight of machine should be 1.5 kg.
 5. The different shape of the machine is either square or rectangle.
 
