@@ -13,7 +13,7 @@ Rangoli is very useful to put in festivals because to attract the home with with
 
 ## 1.1 Question and answer:
 
-|Si.No| Questions| Answer| Objective/Function/Constraint|
+|SI .No| Questions| Answer| Objective/Function/Constraint|
 |---|---|---|---|
 |1.|Should the machine be automatic or manual?|The machine should be Semiautomatic| Objective| 
 |2.|Machine should be fixed or portable?| The machine should be portable| Objective|
@@ -23,9 +23,9 @@ Rangoli is very useful to put in festivals because to attract the home with with
 |6.|Should the machine be user friendly?| Yes| Objective|
 |7.|Is it operated by Bluetooth| No| Function|
 |8.|What is the probable cost?| Try to make it within Rs 5000| Constraint|
-|9.|How much days does battery come?| Atleast 5 days battery will come| Constraint|
-|10.|When will the model get ready?| Atleast 3 months| Constraint|
-|11.|What different shapes can i get?| Square and rectangle| Constraint|
+|9.|How much days does battery come?| At least 5 days battery will come| Constraint|
+|10.|When will the model get ready?| At least 3 months| Constraint|
+|11.|What different shapes can we get the machine?| Square and rectangle| Constraint|
 |12.|How much guarantee do it have?| 2 years guarantee| Constraint|
 
 ## 1.2 Basic survey and requirements
@@ -58,16 +58,23 @@ Design a semi-automatic Rangoli bot machine, which is able to do accurate design
 2.Cost of machine should be with in Rs 5000
 3.The machine should work for 3 HRS continuously.
 4. Maximum weight of machine should be 1.5 kg.
-5. The different shapes should be either square or rectangle
+5. The different shape of the machine is either square or rectangle.
 
 ## Problem definition version 1.2:
 
-Design a semi-automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feets, should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously.
+Design a semi-automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet, should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously.
 
 ## 1.5 Establish Functions
 
-1. design to perform traditional drawing
-2. it should 
+1. Design to perform traditional drawing 
+2. It should be given a list of shapes and we will write the Arduino codes for given shapes
+3. It should be operated without Bluetooth
+4. Machine should work fine for at least 10 to 12 attempts
+5. Materials to be used to draw designs are Rangoli powder or rice paste or drawing with pen or pencil or with chalk.
+
+## Problem definition version 1.3 
+
+Design a semi automatic Rangoli bot machine which is able to do accurate designs and the process should be proper, and it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously. Machine should work fine for at least 10 to 12 attempts. It should be given a list of shapes and we will write the Arduino codes for given shapes.
 
 
 
