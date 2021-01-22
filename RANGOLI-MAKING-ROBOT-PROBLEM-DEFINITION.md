@@ -66,11 +66,11 @@ Design a automatic Rangoli bot machine, which is able to do designs accurate and
 
 ## 1.5 Establish Functions
 
-1. Design to perform traditinoal drawing
+1. Design to perform traditional drawing
 2. Indicate the amount of rangoli left in the bot
 3. Indicate the amount of charge left in the bot
 4. Indicate the commencement of bot
-5. Indicate the completion of the drawimg 
+5. Indicate the completion of the drawing 
 
 ## Problem definition version 1.3 
 
