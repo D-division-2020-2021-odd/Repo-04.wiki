@@ -46,7 +46,7 @@ Rangoli is very useful to put in festivals because to attract the home with with
 |2.| Should be user friendly|
 |3.| Should be automatic|
 |4.| Should work at the faster rate|
-|5.| should indicate the amount of rangoli present in the bot|
+|5.| should be motile on any surface|
 
 ## Problem definition version 1.1:
 
@@ -66,11 +66,11 @@ Design a automatic Rangoli bot machine, which is able to do designs accurate and
 
 ## 1.5 Establish Functions
 
-1. Design to perform traditional drawing 
-2. It should  operate at the faster rate
-3. Machine should have good battery backup
-4. Machine should indicate the commencement of bot
-5. Materials to be used to draw designs are Rangoli powder or rice paste or drawing with pen or pencil or with chalk.
+1. Design to perform traditinoal drawing
+2.Indicate the amount of rangoli left in the bot
+3.Indicate the amount of charge left in the bot
+4.Indicate the commencement of bot
+5. Indicate the completion of the drawimg 
 
 ## Problem definition version 1.3 
 
