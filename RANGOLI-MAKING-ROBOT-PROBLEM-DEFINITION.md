@@ -15,7 +15,7 @@ Rangoli is very useful to put in festivals because to attract the home with with
 
 |SI .No| Questions| Answer| Objective/Function/Constraint|
 |---|---|---|---|
-|1.|Should the machine be automatic or manual?|The machine should be Semiautomatic| Objective| 
+|1.|Should the machine be automatic or manual?|The machine should be automatic| Objective| 
 |2.|Machine should be fixed or portable?| The machine should be portable| Objective|
 |3.|What should be the maximum weight of machine?| less than 1.5 kg| Constraint|
 |4.|What should be the size of machine?| 1.5 cubic feet| Constraint|
@@ -50,7 +50,7 @@ Rangoli is very useful to put in festivals because to attract the home with with
 
 ## Problem definition version 1.1:
 
-Design a semi-automatic Rangoli bot machine, which is able to do accurate designs and the process should be proper, and it should be portable and user friendly with minimum cost.
+Design a automatic Rangoli bot machine, which is able to do accurate designs and the process should be proper, and it should be portable and user friendly with minimum cost.
 
 ## 1.4 Identify constraints
 
@@ -62,7 +62,7 @@ Design a semi-automatic Rangoli bot machine, which is able to do accurate design
 
 ## Problem definition version 1.2:
 
-Design a semi-automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet, should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously.
+Design a automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet, should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously.
 
 ## 1.5 Establish Functions
 
@@ -74,7 +74,7 @@ Design a semi-automatic Rangoli bot machine, which is able to do designs accurat
 
 ## Problem definition version 1.3 
 
-Design a semi automatic Rangoli bot machine which is able to do accurate designs and the process should be proper, and it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously. Machine should work fine for at least 10 to 12 attempts. It should be given a list of shapes and we will write the Arduino codes for given shapes.
+Design a automatic Rangoli bot machine which is able to do accurate designs and the process should be proper, and it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously. Machine should work fine for at least 10 to 12 attempts. It should be given a list of shapes and we will write the Arduino codes for given shapes.
 
 
 
