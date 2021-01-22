@@ -44,9 +44,9 @@ Rangoli is very useful to put in festivals because to attract the home with with
 |---|---|
 |1.| Should be portable|
 |2.| Should be user friendly|
-|3.| Should be semi automatic|
-|4.| Should be in required budget|
-|5.| should be transportable|
+|3.| Should be automatic|
+|4.| Should be in proper shape|
+|5.| should indicate the amount of rangoli present in the bot|
 
 ## Problem definition version 1.1:
 
