@@ -29,3 +29,8 @@
 |16| Countersunk Screw M3*8|-|15|-|
 |17| RAMBo| CNC controller|1|-|
 |18| 12V 5A SMPS|-|1|-|
+
+
+
+## CIRCUIT DIAGRAM
+![](https://github.com/D-division-2020-2021-odd/Repo-04/blob/main/IMG-20210222-WA0010.jpg?raw=true)
