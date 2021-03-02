@@ -1,3 +1,12 @@
+
+
+# FLOW CHART
+
+
+
+
+
+
 # BILL OF MATERIALS:
 
 |SI.NO.| Name of the materials| Specification| Quantity| Fabrication process|
