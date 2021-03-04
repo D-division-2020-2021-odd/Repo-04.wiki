@@ -20,3 +20,5 @@
 |16| Countersunk Screw M3*8|-|15|-|
 |17| RAMBo| CNC controller|1|-|
 |18| 12V 5A SMPS|-|1|-|
+
+## CIRCUIT DIAGRAM:
