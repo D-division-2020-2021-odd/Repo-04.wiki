@@ -22,3 +22,6 @@
 |18| 12V 5A SMPS|-|1|-|
 
 ## CIRCUIT DIAGRAM:
+
+
+
